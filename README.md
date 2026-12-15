@@ -2,6 +2,8 @@
 
 An interactive guide to PJM Interconnection for people new to the power industry. It walks through every topic in the [PJM Learning Center](https://learn.pjm.com/) as short, step-through isometric lessons. It is built on the same engine as [gridexplained](https://github.com/alexly0329-cpu/gridexplained). There is no build step and no dependencies.
 
+Live at https://pjmexplained.pages.dev.
+
 This is an independent study project. It is not affiliated with or endorsed by PJM. Each lesson links to the PJM pages and fact sheets it draws on, and those remain the authority.
 
 ## Run
