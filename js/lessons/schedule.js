@@ -9,7 +9,7 @@ const band = (lo, hi, c) => `<path d="M${X(0)},${Y(lo(0))}${LOAD.map((_, h) => `
 const BASE = 0.5, MID = (h) => Math.min(LOAD[h], 0.85);
 const stack = band(() => 0, () => BASE, '#cfc0e8') + band(() => BASE, MID, '#f0c08f') + band(MID, (h) => LOAD[h], '#e5534b')
   + `<path d="${smooth(LOAD.map((v, h) => [X(h), Y(v + 0.08)]))}" fill="none" stroke="#2b2722" stroke-width="1.8" stroke-dasharray="5 4"/>`
-  + `<path class="ax" d="M30,150H294"/><text x="34" y="${Y(.25)}" style="font-size:9px;font-weight:700;fill:#172720">base load: nuclear, large coal</text><text x="120" y="${Y(.68)}" style="font-size:9px;font-weight:700;fill:#172720">intermediate</text><text x="170" y="${Y(.9)}" style="font-size:9px;font-weight:700;fill:#172720">peakers</text><text x="34" y="40" style="font-size:8.5px">dashed: forecast + reserve</text>`;
+  + `<path class="ax" d="M30,150H294"/><text x="34" y="${Y(.25)}" style="font-size:9px;font-weight:700;fill:#0f2433">base load: nuclear, large coal</text><text x="120" y="${Y(.68)}" style="font-size:9px;font-weight:700;fill:#0f2433">intermediate</text><text x="170" y="${Y(.9)}" style="font-size:9px;font-weight:700;fill:#0f2433">peakers</text><text x="34" y="40" style="font-size:8.5px">dashed: forecast + reserve</text>`;
 
 export default {
   id: 'scheduling', title: 'Scheduling Generation', icon: 'clock', time: 6, level: 'Beginner',

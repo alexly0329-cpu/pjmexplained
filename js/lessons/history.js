@@ -16,7 +16,7 @@ export default {
   tagline: 'From three utilities sharing plants in 1927 to the largest grid operator in North America.',
   src: [src('History Highway', 'history-highway.html'), src('Benefits of PJM Membership', 'electricity-basics/benefits-of-pjm-membership.aspx')],
   stats: [{ id: 'era', label: 'Era', icon: 'clock' }, { id: 'shift', label: 'Big shift', icon: 'sparkle' }],
-  legend: [['#e9fc82', 'milestone'], ['#c9ccd1', 'road ahead']],
+  legend: [['#a9d4ec', 'milestone'], ['#c9ccd1', 'road ahead']],
   learn: [
     { t: 'Why three utilities pooled in 1927', at: 0 }, { t: 'From utility club to independent operator', at: 1 },
     { t: 'The first bid-based markets', at: 2 }, { t: 'Long-range planning and capacity auctions', at: 3 },

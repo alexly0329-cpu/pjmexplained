@@ -86,7 +86,7 @@ const done = new Set(store.get('pjm-done', []));
 
 // ---------- theme ----------
 const root = document.documentElement;
-const setTheme = (t) => { root.dataset.theme = t; store.set('pjm-theme', t); $('#theme').innerHTML = ic(t === 'dark' ? 'sunmode' : 'moon'); $('meta[name=theme-color]').content = t === 'dark' ? '#0d1915' : '#172c26'; };
+const setTheme = (t) => { root.dataset.theme = t; store.set('pjm-theme', t); $('#theme').innerHTML = ic(t === 'dark' ? 'sunmode' : 'moon'); $('meta[name=theme-color]').content = t === 'dark' ? '#00324d' : '#005581'; };
 setTheme(root.dataset.theme || 'light');
 $('#theme').onclick = () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
 

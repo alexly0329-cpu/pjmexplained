@@ -7,7 +7,7 @@ export default {
   tagline: 'PJM’s own subsidiaries, its peers, the standards bodies and the governments around it, in one map.',
   src: [src('Industry Groups', 'electricity-basics/industry-groups.aspx'), fs('Governance', 'governance-fact-sheet')],
   stats: [{ id: 'ring', label: 'Ring', icon: 'layers' }, { id: 'eg', label: 'Examples', icon: 'users' }],
-  legend: [['#e9fc82', 'PJM companies'], ['#9fdcd3', 'peers'], ['#cfc0e8', 'standards'], ['#c9ccd1', 'government']],
+  legend: [['#a9d4ec', 'PJM companies'], ['#9fdcd3', 'peers'], ['#cfc0e8', 'standards'], ['#c9ccd1', 'government']],
   learn: [
     { t: 'PJM’s own companies: Settlement, EIS/GATS, Connext', at: 0 }, { t: 'Watchdogs: Monitoring Analytics, OPSI, CAPS', at: 1 },
     { t: 'Peers: IRC, GO15, EIPC, MISO joint market, SGIP', at: 2 }, { t: 'Standards: NERC, NAESB, ReliabilityFirst', at: 3 },

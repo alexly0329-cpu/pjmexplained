@@ -14,14 +14,14 @@ export function bars(rows, { w = 290, labelW = 96, max, y0 = 34, h = 16, gap = 9
 export function list(rows, { y0 = 32, gap = 28, fills = [] } = {}) {
   return rows.map((r, i) => {
     const [t, s] = Array.isArray(r) ? r : [r], y = y0 + i * gap;
-    return `<rect x="12" y="${y}" width="16" height="16" fill="${fills[i] || '#e9fc82'}" stroke="var(--obj-edge)" stroke-width="1.5"/><text x="20" y="${y + 12}" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#172720">${i + 1}</text><text x="36" y="${y + 8}" style="font-size:10px;font-weight:700;fill:var(--ink)">${esc(t)}</text>${s ? `<text x="36" y="${y + 19}" style="font-size:8.5px">${esc(s)}</text>` : ''}`;
+    return `<rect x="12" y="${y}" width="16" height="16" fill="${fills[i] || '#a9d4ec'}" stroke="var(--obj-edge)" stroke-width="1.5"/><text x="20" y="${y + 12}" text-anchor="middle" style="font-size:9.5px;font-weight:700;fill:#0f2433">${i + 1}</text><text x="36" y="${y + 8}" style="font-size:10px;font-weight:700;fill:var(--ink)">${esc(t)}</text>${s ? `<text x="36" y="${y + 19}" style="font-size:8.5px">${esc(s)}</text>` : ''}`;
   }).join('');
 }
 export function table(head, rows, { cols, y0 = 32, rowH = 20, hl, W = 276 } = {}) {
   let out = head.map((h, i) => `<text x="${cols[i]}" y="${y0}" style="font-size:8px;font-weight:700;letter-spacing:.06em;fill:var(--muted)">${esc(h.toUpperCase())}</text>`).join('') + `<path d="M12,${y0 + 6}H${W}" stroke="var(--obj-edge)" stroke-width="1"/>`;
   rows.forEach((r, j) => {
     const y = y0 + 22 + j * rowH;
-    if (hl === j) out += `<rect x="8" y="${y - 12}" width="${W - 4}" height="${rowH - 2}" fill="#e9fc82" opacity=".55"/>`;
+    if (hl === j) out += `<rect x="8" y="${y - 12}" width="${W - 4}" height="${rowH - 2}" fill="#a9d4ec" opacity=".55"/>`;
     out += r.map((c, i) => `<text x="${cols[i]}" y="${y}" style="font-size:9.5px;fill:var(--ink);${i === 0 ? 'font-weight:700' : ''}">${esc(c)}</text>`).join('');
   });
   return out;

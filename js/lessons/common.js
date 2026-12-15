@@ -16,7 +16,7 @@ export function house(s, id, x, y, o = {}) {
 // Spinning rotor seen from above, drawn flat on the iso ground plane. spin = CSS duration or var().
 export function flywheel(x, y, z, r, spin) {
   const [px, py] = P(x, y, z), R = r * 30 * 1.22;
-  return `<g transform="translate(${px.toFixed(1)},${py.toFixed(1)}) scale(1 .577)"><circle class="o" r="${R.toFixed(1)}" fill="#c9ccd1"/><g class="spin" style="--spin:${spin}"><circle r="${(R * 0.7).toFixed(1)}" fill="none" stroke="#2b2722" stroke-width="3" stroke-dasharray="${(R * 0.7 * 0.5).toFixed(1)} ${(R * 0.7 * 0.5).toFixed(1)}"/><path d="M0,${-R}V${R}M${-R},0H${R}" stroke="#2b2722" stroke-width="3.5" stroke-linecap="round"/><circle r="5" fill="#e9fc82" stroke="#2b2722" stroke-width="2"/></g></g>`;
+  return `<g transform="translate(${px.toFixed(1)},${py.toFixed(1)}) scale(1 .577)"><circle class="o" r="${R.toFixed(1)}" fill="#c9ccd1"/><g class="spin" style="--spin:${spin}"><circle r="${(R * 0.7).toFixed(1)}" fill="none" stroke="#2b2722" stroke-width="3" stroke-dasharray="${(R * 0.7 * 0.5).toFixed(1)} ${(R * 0.7 * 0.5).toFixed(1)}"/><path d="M0,${-R}V${R}M${-R},0H${R}" stroke="#2b2722" stroke-width="3.5" stroke-linecap="round"/><circle r="5" fill="#a9d4ec" stroke="#2b2722" stroke-width="2"/></g></g>`;
 }
 
 // Catmull-Rom → cubic Bézier through points [[x,y],…] for smooth chart lines.

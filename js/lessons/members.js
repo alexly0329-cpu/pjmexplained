@@ -7,7 +7,7 @@ export default {
   tagline: 'Who can join PJM, the five sectors every member must fit, and what joining actually takes.',
   src: [src('Membership Organization', 'pjm-structure/member-org.aspx'), src('Doing Business with PJM FAQs', 'pjm-structure/governance/doing-business-with-pjm-faqs.aspx'), fs('Membership in PJM', 'pjm-membership-fact-sheet')],
   stats: [{ id: 'who', label: 'Who', icon: 'users' }, { id: 'vote', label: 'Votes at MC/MRC?', icon: 'doc' }],
-  legend: [['#e9fc82', 'sector'], ['#6f9a3c', 'participation']],
+  legend: [['#a9d4ec', 'sector'], ['#6f9a3c', 'participation']],
   learn: [
     { t: 'Members vs stakeholders', at: 0 }, { t: 'The five sectors', at: 1 }, { t: 'Lines of business', at: 2 },
     { t: 'Voting, Affiliate, Associate and Special members', at: 3 }, { t: 'Ex officio participants', at: 4 }, { t: 'How to join: steps, 90 days, credit, FERC authority', at: 5 },

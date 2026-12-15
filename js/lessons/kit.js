@@ -34,7 +34,7 @@ export function building(s, id, x, y, label, o = {}) {
 // PJM control room: low building with a glowing wall screen.
 export function control(s, id, x, y, o = {}) {
   const w = 1.8, d = 1.4, h = 1.0;
-  const scr = `<polygon fill="#1d2a24" stroke="var(--obj-edge)" stroke-width="1.5" points="${[[x + w, y + 0.2, 0.25], [x + w, y + d - 0.2, 0.25], [x + w, y + d - 0.2, 0.8], [x + w, y + 0.2, 0.8]].map(q).join(' ')}"/><path class="glow" stroke="#e9fc82" stroke-width="1.6" fill="none" d="M${q([x + w, y + 0.3, 0.5])}L${q([x + w, y + 0.55, 0.65])}L${q([x + w, y + 0.8, 0.4])}L${q([x + w, y + 1.0, 0.6])}"/>`;
+  const scr = `<polygon fill="#10202b" stroke="var(--obj-edge)" stroke-width="1.5" points="${[[x + w, y + 0.2, 0.25], [x + w, y + d - 0.2, 0.25], [x + w, y + d - 0.2, 0.8], [x + w, y + 0.2, 0.8]].map(q).join(' ')}"/><path class="glow" stroke="#a9d4ec" stroke-width="1.6" fill="none" d="M${q([x + w, y + 0.3, 0.5])}L${q([x + w, y + 0.55, 0.65])}L${q([x + w, y + 0.8, 0.4])}L${q([x + w, y + 1.0, 0.6])}"/>`;
   s.box(id, x, y, 0, w, d, h, o.color || 'white', { ...o, label: o.label ?? { t: 'PJM control room', icon: 'gauge' }, extra: scr });
 }
 // A small stack of coins for money flows.

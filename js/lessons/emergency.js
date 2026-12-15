@@ -35,7 +35,7 @@ export default {
     s.flow('cmd', [[5.4, 3.9, 0.9], [8.2, 1.9, 0.9]], 'cash');
     s.flow('cmd2', [[5.4, 5.2, 0.9], [7.8, 6.8, 0.9]], 'cash');
     s.flow('crank', [[5.2, 7.6, 0.3], [5.0, 5.2, 0.3]], 'hv', { from: 5 });
-    s.card('lad', 'ESCALATION LADDER (SIMPLIFIED)', list(LADDER, { gap: 24, fills: ['#e9fc82', '#e9fc82', '#fde3a7', '#f0c08f', '#f2a79b', '#e5534b'] }), { w: 330, h: 180, from: 1, until: 3 });
+    s.card('lad', 'ESCALATION LADDER (SIMPLIFIED)', list(LADDER, { gap: 24, fills: ['#a9d4ec', '#a9d4ec', '#fde3a7', '#f0c08f', '#f2a79b', '#e5534b'] }), { w: 330, h: 180, from: 1, until: 3 });
   },
   steps: [
     {

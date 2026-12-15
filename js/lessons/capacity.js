@@ -7,7 +7,7 @@ const X = (mw) => 34 + mw * 2.5, Y = (p) => 150 - p * 0.25;
 const vrr = `<path class="ax" d="M34,150H294M34,150V30"/>
   <path d="M${X(0)},${Y(440)}H${X(60)}L${X(80)},${Y(180)}L${X(100)},${Y(0)}" fill="none" stroke="#7c63d0" stroke-width="2.6"/>
   <path d="M${X(10)},${Y(20)}H${X(40)}V${Y(60)}H${X(62)}V${Y(130)}H${X(74)}V${Y(260)}H${X(90)}V${Y(420)}H${X(100)}" fill="none" stroke="#d0683a" stroke-width="2.2"/>
-  <circle cx="${X(71.5)}" cy="${Y(285)}" r="4.5" fill="#e9fc82" stroke="var(--obj-edge)" stroke-width="1.6"/>
+  <circle cx="${X(71.5)}" cy="${Y(285)}" r="4.5" fill="#a9d4ec" stroke="var(--obj-edge)" stroke-width="1.6"/>
   <text x="${X(62)}" y="${Y(440) + 12}" style="font-size:8.5px;font-weight:700;fill:#7c63d0">VRR demand curve</text><text x="${X(76)}" y="${Y(420) + 4}" style="font-size:8.5px;font-weight:700;fill:#d0683a">offers</text>
   <text x="${X(36)}" y="${Y(285) - 6}" style="font-size:8.5px;font-weight:700;fill:var(--ink)">clearing price</text><text x="240" y="164">MW →</text><text x="2" y="36">$/MW-day</text>`;
 

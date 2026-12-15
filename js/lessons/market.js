@@ -30,7 +30,7 @@ export default {
       x += w;
     });
     const pl = [[X0, 3.0, 0], [X0, 7.2, 0], [X0, 7.2, 3.3], [X0, 3.0, 3.3]].map((p) => P(...p).map((n) => n.toFixed(1)).join(',')).join(' ');
-    s.raw('demand', `<g style="transform:translate(var(--mx,0px),var(--my,0px));transition:transform 1.1s cubic-bezier(.4,0,.2,1)"><polygon points="${pl}" fill="#e9fc82" fill-opacity=".38" stroke="#2b2722" stroke-width="2.2" stroke-dasharray="6 4"/></g>`, { from: 2, until: 3, k: 60 });
+    s.raw('demand', `<g style="transform:translate(var(--mx,0px),var(--my,0px));transition:transform 1.1s cubic-bezier(.4,0,.2,1)"><polygon points="${pl}" fill="#a9d4ec" fill-opacity=".38" stroke="#2b2722" stroke-width="2.2" stroke-dasharray="6 4"/></g>`, { from: 2, until: 3, k: 60 });
     s.card('ws', 'WHO BUYS FROM WHOM', table(['Market', 'Seller', 'Buyer', 'Regulator'], [['Wholesale', 'generators', 'resellers', 'FERC'], ['Retail', 'utility / supplier', 'homes, firms', 'state PUC']], { cols: [12, 82, 170, 240], W: 296 }), { w: 304, h: 96, from: 0, until: 1 });
     s.card('ret', 'RETAIL CHOICE', table(['Buy from', 'Price set by'], [['Local utility (default)', 'state regulators'], ['Competitive retailer', 'contract with you'], ['Either way, energy came via', 'the wholesale market']], { cols: [12, 170], W: 296 }), { w: 304, h: 118, from: 4, until: 4 });
   },

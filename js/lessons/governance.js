@@ -7,7 +7,7 @@ export default {
   tagline: 'An independent board, a members committee, and the four documents that define every rule PJM runs on.',
   src: [src('Governance', 'pjm-structure/governance.aspx'), src('How are board members selected?', 'pjm-structure/governance/doing-business-with-pjm-faqs/how-are-board-members-selected.aspx'), fs('Governing Documents', 'pjm-governing-documents-fact-sheet')],
   stats: [{ id: 'body', label: 'Body / document', icon: 'doc' }, { id: 'power', label: 'Role', icon: 'landmark' }],
-  legend: [['#e9fc82', 'governing body'], ['#9fb0a5', 'document']],
+  legend: [['#a9d4ec', 'governing body'], ['#9fb0a5', 'document']],
   learn: [
     { t: 'The two-tier model: Board + Members Committee', at: 0 }, { t: 'Who sits on the Board and how they are chosen', at: 1 },
     { t: 'The Liaison Committee', at: 2 }, { t: 'Tariff, Operating Agreement, RAA, CTOA', at: 3 }, { t: 'Manuals: the detailed rulebook', at: 4 },
