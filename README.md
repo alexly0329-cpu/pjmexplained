@@ -2,7 +2,7 @@
 
 An interactive guide to PJM Interconnection for people new to the power industry. It walks through every topic in the [PJM Learning Center](https://learn.pjm.com/) as short, step-through isometric lessons. It is built on the same engine as [gridexplained](https://github.com/alexly0329-cpu/gridexplained). There is no build step and no dependencies.
 
-Live at https://pjmexplained.pages.dev.
+Live at https://pjmexplained.alex-ly0329.workers.dev.
 
 This is an independent study project. It is not affiliated with or endorsed by PJM. Each lesson links to the PJM pages and fact sheets it draws on, and those remain the authority.
 
@@ -57,4 +57,4 @@ Figures come from the Learning Center pages and fact sheets as published in 2026
 
 ## Deploy
 
-The site is static. On Cloudflare Pages, connect this repository with no build command and `/` as the output directory, or upload it with `npx wrangler pages deploy . --project-name pjmexplained`.
+The site is static. It runs as the Cloudflare Worker `pjmexplained`, connected to this repository, so every push to `main` deploys with `npx wrangler deploy` and no build command.
